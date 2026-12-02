@@ -1,5 +1,5 @@
 plugins { id 'com.android.application' }
-repositories { mavenCentral() }
+repositories { mavenCentral(); maven { url 'https://api.xposed.info/' } }
 android {
     namespace 'com.eta.tgnofee'
     compileSdk 34
