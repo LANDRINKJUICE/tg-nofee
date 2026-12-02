@@ -1,4 +1,5 @@
 plugins { id 'com.android.application' }
+repositories { mavenCentral() }
 android {
     namespace 'com.eta.tgnofee'
     compileSdk 34
